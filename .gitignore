@@ -1,0 +1,5 @@
+build/
+desktop-test/
+*.idsig
+*.apk.idsig
+.DS_Store
